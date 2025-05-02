@@ -1,3 +1,4 @@
+
 import type { Config } from "tailwindcss";
 
 export default {
@@ -51,6 +52,12 @@ export default {
 				card: {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
+				},
+				shop: {
+					DEFAULT: '#101010',
+					accent: '#e63946',
+					light: '#f8f9fa',
+					muted: '#6c757d',
 				},
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
